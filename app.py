@@ -13,7 +13,7 @@ from scapy.all import PcapReader, IP, IPv6, TCP, UDP, SCTP, Raw, Ether, ARP
 
 st.set_page_config(page_title="5G PCAP Insights by NKS", page_icon="", layout="wide")
 
-st.title("📡 5G PCAP Insight")
+st.title("5G PCAP Insights by NKS")
 st.caption("Protocol sequence • 5G Core visibility • Application traffic • File transmission evidence")
 
 st.info(
