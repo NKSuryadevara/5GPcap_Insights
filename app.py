@@ -11,7 +11,7 @@ import pandas as pd
 import streamlit as st
 from scapy.all import PcapReader, IP, IPv6, TCP, UDP, SCTP, Raw, Ether, ARP
 
-st.set_page_config(page_title="5G PCAP Insight", page_icon="📡", layout="wide")
+st.set_page_config(page_title="5G PCAP Insights by NKS", page_icon="", layout="wide")
 
 st.title("📡 5G PCAP Insight")
 st.caption("Protocol sequence • 5G Core visibility • Application traffic • File transmission evidence")
@@ -461,5 +461,5 @@ else:
     st.markdown("""
     **Supported analysis:** IPv4/IPv6, ARP, TCP, UDP, SCTP, port-based NGAP/PFCP/GTP-U candidates, DNS, HTTP hints, database port hints, and common file signatures.
 
-    **Important:** this is a packet-inspection teaching tool, not a complete 3GPP protocol decoder. Use Wireshark alongside it for detailed NGAP/PFCP/GTP information elements and for validating packet-level findings.
+    **Important Note:** this is a packet-inspection teaching tool, not a complete 3GPP protocol decoder. Use Wireshark alongside it for detailed NGAP/PFCP/GTP information elements and for validating packet-level findings.
     """)
